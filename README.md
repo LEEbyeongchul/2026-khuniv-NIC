@@ -10,7 +10,7 @@
 
 사용 기술: FastAPI, SQLAlchemy, SQLite/PostgreSQL(pgvector), React, TypeScript, Vite
 
-## 맡은 일
+## 나의 역할
 
 지도와 결제 추천, 카드 혜택 데이터 정리, 크롤러, React 화면 4개를 맡았습니다. 장학금 매칭과 챗봇은 다른 팀원이 만들었습니다.
 
